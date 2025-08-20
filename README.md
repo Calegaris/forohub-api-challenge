@@ -30,6 +30,13 @@ La API cuenta con los siguientes endpoints para la gestión de tópicos, siguien
 * **DELETE /topicos/{id}**
     - **Descripción**: Elimina un tópico por su ID.
     - **Ejemplo**: `/topicos/1`
+    - 
+- ### Autenticación (JWT)
+
+* **POST /login**
+    - **Descripción**: Autentica a un usuario y genera un token JWT para acceder a los endpoints protegidos.
+    - **Cuerpo de la solicitud**: `{ "correo": "...", "contrasena": "..." }`
+    - **Respuesta**: Un token JWT en formato de texto plano.
 
 ---
 
@@ -43,6 +50,8 @@ La API cuenta con los siguientes endpoints para la gestión de tópicos, siguien
 * **Herramienta de Migración**: Hibernate DDL (en lugar de Flyway por compatibilidad)
 * **Librerías**: Lombok, Spring Security (temporalmente deshabilitado para desarrollo), Spring Data JPA
 * **Documentación de API**: Insomnia
+* **Seguridad**: Spring Security
+* **Autenticación**: JWT (con la librería Auth0)
 
 ---
 
@@ -53,6 +62,8 @@ La API cuenta con los siguientes endpoints para la gestión de tópicos, siguien
 3.  **Ejecutar la aplicación**: Desde tu IDE o con Maven, ejecuta la clase principal `ForohubApplication`.
 
 ---
+
+
 
 ## ✒️ Autor
 

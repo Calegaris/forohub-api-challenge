@@ -2,4 +2,8 @@
 package com.alura.forohub.usuario.repositorio;
 import com.alura.forohub.usuario.Usuario;
 import org.springframework.data.jpa.repository.JpaRepository;
-public interface UsuarioRepository extends JpaRepository<Usuario, Long> {}
+import org.springframework.security.core.userdetails.UserDetails;
+
+public interface UsuarioRepository extends JpaRepository<Usuario, Long> {
+    UserDetails findByCorreoElectronico(String correoElectronico);
+}
